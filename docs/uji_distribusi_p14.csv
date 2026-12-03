@@ -1,0 +1,10 @@
+workload_type,variable,n,skewness,shapiro_stat,shapiro_p,ks_expon_stat,ks_expon_p_boot,kesimpulan_distribusi
+CPU Intensive,cpu_percent_norm,40,-1.1493,0.9084,0.003382,0.6188,0.0005,"Menyimpang dari Normal & Eksponensial (bootstrap KS p < 0,05)"
+CPU Intensive,ram_increase_mib,40,,,,,,"Konstan (varians nol, tidak dimodelkan)"
+CPU Intensive,duration_sec,40,0.3963,0.9079,0.003273,0.318,0.0005,"Menyimpang dari Normal & Eksponensial (bootstrap KS p < 0,05)"
+Memory Intensive,cpu_percent_norm,40,-0.1592,0.9712,0.393256,0.6099,0.0005,"Konsisten dengan Normal (Shapiro-Wilk p >= 0,05)"
+Memory Intensive,ram_increase_mib,40,-0.0,0.8588,0.000148,0.3271,0.0005,Multimodal (4 klaster ukuran input; tidak Normal/Eksponensial)
+Memory Intensive,duration_sec,40,0.0036,0.9047,0.002626,0.3061,0.0005,"Menyimpang dari Normal & Eksponensial (bootstrap KS p < 0,05)"
+Mixed Workload,cpu_percent_norm,40,-1.0238,0.9322,0.018985,0.5521,0.0005,"Menyimpang dari Normal & Eksponensial (bootstrap KS p < 0,05)"
+Mixed Workload,ram_increase_mib,40,0.1607,0.8505,9.3e-05,0.3507,0.0005,Multimodal (4 klaster ukuran input; tidak Normal/Eksponensial)
+Mixed Workload,duration_sec,40,0.9233,0.86,0.000159,0.2364,0.0005,"Menyimpang dari Normal & Eksponensial (bootstrap KS p < 0,05)"

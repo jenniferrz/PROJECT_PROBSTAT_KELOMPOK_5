@@ -1,0 +1,7 @@
+kelompok_data,variabel,distribusi,n,metode,param_1_mu,param_2_sigma_mle,std_sampel,ci95_mean_bawah,ci95_mean_atas,konteks
+CPU Intensive,cpu_percent_norm,Normal,40,MLE & Sample t-CI,4.9645,0.0608,0.0616,4.9448,4.9841,Karakteristik utilisasi CPU workload
+Memory Intensive,cpu_percent_norm,Normal,40,MLE & Sample t-CI,4.9126,0.121,0.1225,4.8734,4.9517,Karakteristik utilisasi CPU workload
+Mixed Workload,cpu_percent_norm,Normal,40,MLE & Sample t-CI,16.8212,1.0859,1.0997,16.4694,17.1729,Karakteristik utilisasi CPU workload
+CPU Intensive (100M iterasi),duration_sec,Normal,10,MLE & Sample t-CI,12.0723,1.6576,1.7472,10.8224,13.3222,Waktu pemrosesan pada beban input terbesar
+Memory Intensive (32M elemen),duration_sec,Normal,10,MLE & Sample t-CI,2.3156,0.0739,0.0779,2.2599,2.3713,Waktu pemrosesan pada beban input terbesar
+Mixed Workload (1000x1000),duration_sec,Normal,10,MLE & Sample t-CI,4.6448,0.7468,0.7872,4.0817,5.208,Waktu pemrosesan pada beban input terbesar

@@ -1,0 +1,10 @@
+workload_type,variable,n,q1,q3,iqr,lower_bound,upper_bound,outlier_count,note
+CPU Intensive,cpu_percent_norm,40,4.9327,5.0137,0.081,4.8112,5.1353,2,Normal
+CPU Intensive,ram_increase_mib,40,0.0078,0.0078,0.0,0.0078,0.0078,0,Variasi nol (konstan)
+CPU Intensive,duration_sec,40,4.9852,9.5237,4.5385,-1.8226,16.3314,1,Normal
+Memory Intensive,cpu_percent_norm,40,4.8506,4.9821,0.1315,4.6533,5.1794,2,Normal
+Memory Intensive,ram_increase_mib,40,105.9326,198.2851,92.3525,-32.5962,336.814,0,Normal
+Memory Intensive,duration_sec,40,1.0258,1.9798,0.954,-0.4052,3.4108,0,Normal
+Mixed Workload,cpu_percent_norm,40,16.201,17.6764,1.4753,13.988,19.8894,1,Normal
+Mixed Workload,ram_increase_mib,40,16.2998,31.1719,14.872,-6.0082,53.4799,0,Normal
+Mixed Workload,duration_sec,40,0.8748,2.7615,1.8867,-1.9552,5.5915,1,Normal

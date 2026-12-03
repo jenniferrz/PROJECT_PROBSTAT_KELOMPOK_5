@@ -1,0 +1,9 @@
+kelompok,variabel_x,variabel_y,n,pearson_r,pearson_p,arah,kekuatan,signifikan_0_05,spearman_rho,spearman_p
+Keseluruhan (Gabungan),cpu_percent_norm,duration_sec,120,-0.2731,0.0025461948266883336,Negatif,Lemah,True,-0.0605,0.5113859228742332
+Keseluruhan (Gabungan),ram_increase_mib,duration_sec,120,-0.3923,9.355981797344085e-06,Negatif,Lemah,True,-0.5472,1.0036683040355103e-10
+CPU Intensive,cpu_percent_norm,duration_sec,40,0.1694,0.2961373882461817,Positif,Sangat Lemah,False,-0.03,0.8541104852167358
+CPU Intensive,ram_increase_mib,duration_sec,40,,,Tidak dapat dihitung,Varians X nol (konstan),False,,
+Memory Intensive,cpu_percent_norm,duration_sec,40,-0.1128,0.4881312653411112,Negatif,Sangat Lemah,False,-0.1447,0.37316976112315764
+Memory Intensive,ram_increase_mib,duration_sec,40,0.9956,9.882982852699708e-41,Positif,Sangat Kuat,True,0.9474,2.1273249136019448e-20
+Mixed Workload,cpu_percent_norm,duration_sec,40,0.5899,6.188816163150038e-05,Positif,Sedang,True,0.6749,1.7895819198158555e-06
+Mixed Workload,ram_increase_mib,duration_sec,40,0.9259,1.188555394639708e-17,Positif,Sangat Kuat,True,0.9435,8.10511930224327e-20

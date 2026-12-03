@@ -1,0 +1,4 @@
+workload_type,jumlah_kelompok,n_per_kelompok,shapiro_res_stat,shapiro_res_p,levene_stat,levene_p,asumsi_parametrik_terpenuhi,metode_uji,statistik_uji,p_value,p_value_holm_3_workload,keputusan_H0
+CPU Intensive,4,10,0.4277,2.625554428218734e-11,1.2316,0.31242009732009984,False,Kruskal-Wallis,36.5854,5.631198837697744e-08,1.6893596513093232e-07,Tolak H0
+Memory Intensive,4,10,0.9059,0.002843549153038322,0.5006,0.6842608205305282,False,Kruskal-Wallis,36.5854,5.631198837697744e-08,1.6893596513093232e-07,Tolak H0
+Mixed Workload,4,10,0.8817,0.0005850833395404443,23.6619,1.2335659309315709e-08,False,Kruskal-Wallis,36.5854,5.631198837697744e-08,1.6893596513093232e-07,Tolak H0

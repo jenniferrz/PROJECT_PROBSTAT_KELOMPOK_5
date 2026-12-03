@@ -1,0 +1,7 @@
+skenario,variabel,distribusi,mu_empiris,std_empiris,ambang_p90_empiris,mean_simulasi,std_simulasi,p_lebih_dari_p90_sim,p_lebih_dari_p90_teori
+CPU Norm - CPU Intensive,cpu_percent_norm,Normal,4.9645,0.0616,5.0274,4.9638,0.0619,0.1522,0.1533
+CPU Norm - Memory Intensive,cpu_percent_norm,Normal,4.9126,0.1225,5.0581,4.9151,0.1229,0.1269,0.1174
+CPU Norm - Mixed Workload,cpu_percent_norm,Normal,16.8212,1.0997,17.8673,16.837,1.1032,0.1745,0.1707
+Durasi Puncak - CPU Intensive (100M iterasi),duration_sec,Normal,12.0723,1.7472,12.3484,12.0603,1.7568,0.427,0.4372
+Durasi Puncak - Memory Intensive (32M elemen),duration_sec,Normal,2.3156,0.0779,2.405,2.314,0.0775,0.1192,0.1256
+Durasi Puncak - Mixed Workload (1000x1000),duration_sec,Normal,4.6448,0.7872,5.4692,4.6412,0.7873,0.1455,0.1475

@@ -1,0 +1,9 @@
+kelompok,model,n,intercept_a,slope_b,r_squared,adj_r_squared,f_stat,p_value_model,rmse,res_shapiro_p,hetero_spearman_p,persamaan
+Keseluruhan (Gabungan),Model 1 (CPU -> Durasi),120,5.1721,-0.1669,0.0746,0.0667,9.5093,0.0025461948266883613,3.3137,0.0,1e-06,Y = 5.1721 - 0.1669X
+Keseluruhan (Gabungan),Model 2 (RAM -> Durasi),120,4.7076,-0.0174,0.1539,0.1467,21.4645,9.35598179734406e-06,3.1685,0.0,0.0,Y = 4.7076 - 0.0174X
+CPU Intensive,Model 1 (CPU -> Durasi),40,-41.2578,9.7915,0.0287,0.0031,1.1222,0.296137388246182,3.4629,0.031779,0.207715,Y = -41.2578 + 9.7915X
+CPU Intensive,Model 2 (RAM -> Durasi),40,,,,,,,,,,Tidak dibangun (varians X nol)
+Memory Intensive,Model 1 (CPU -> Durasi),40,4.3971,-0.598,0.0127,-0.0132,0.4901,0.48813126534111156,0.637,0.010113,0.553883,Y = 4.3971 - 0.5980X
+Memory Intensive,Model 2 (RAM -> Durasi),40,0.0349,0.0093,0.9913,0.991,4312.3718,9.88298285270922e-41,0.0599,0.00478,0.045428,Y = 0.0349 + 0.0093X
+Mixed Workload,Model 1 (CPU -> Durasi),40,-11.8454,0.838,0.3479,0.3308,20.2757,6.18881616314996e-05,1.2457,0.005765,0.028855,Y = -11.8454 + 0.8380X
+Mixed Workload,Model 2 (RAM -> Durasi),40,-1.084,0.1386,0.8573,0.8535,228.2888,1.1885553946397755e-17,0.5827,0.011216,1e-06,Y = -1.0840 + 0.1386X
