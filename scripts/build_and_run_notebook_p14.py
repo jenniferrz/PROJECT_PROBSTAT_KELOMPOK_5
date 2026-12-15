@@ -44,7 +44,7 @@ def code_cell(source: str) -> dict:
 
 CELLS = [
     md_cell(
-        """# Project Probabilitas dan Statistika (INF12107) — Kelompok 5
+        r"""# Project Probabilitas dan Statistika (INF12107) — Kelompok 5
 ## Tahap 3 (Pertemuan 14): Distribusi Probabilitas, Simulasi, Estimasi Parameter, dan Pengujian Hipotesis
 
 **Judul Penelitian:**  

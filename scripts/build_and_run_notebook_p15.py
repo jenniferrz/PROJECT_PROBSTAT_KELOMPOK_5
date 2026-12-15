@@ -157,7 +157,7 @@ print("=== HASIL ANALISIS KORELASI PEARSON & SPEARMAN (alpha = 0,05) ===")
 print(df_corr.to_string(index=False))"""
     ),
     md_cell(
-        """**Interpretasi Korelasi:**
+        r"""**Interpretasi Korelasi:**
 - **Gabungan ($N = 120$):** `cpu_percent_norm` berkorelasi negatif lemah dengan `duration_sec` ($r = -0,2731, p = 0,0025$; Spearman $\rho = -0,0605, p = 0,5114$), dan `ram_increase_mib` berkorelasi negatif lemah ($r = -0,3923, p = 9,36 \times 10^{-6}$; Spearman $\rho = -0,5472, p = 1,00 \times 10^{-10}$). Pola negatif pada data gabungan ini dipengaruhi oleh perbedaan karakteristik antar-workload (*Simpson's paradox*): *CPU Intensive* berdurasi paling lama dengan RAM konstan nol dan CPU ~5%, sedangkan *Memory Intensive* berdurasi paling singkat dengan RAM besar.
 - **Per Workload:**
   - **CPU Intensive ($n = 40$):** `cpu_percent_norm` tidak berkorelasi signifikan dengan `duration_sec` ($r = 0,1694, p = 0,2961$; Spearman $\rho = -0,0300, p = 0,8541$), sedangkan korelasi RAM tidak dapat dihitung karena varians nol (`0,0078 MiB`).
